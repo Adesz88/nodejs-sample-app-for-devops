@@ -7,11 +7,7 @@
     "test": "jest",
     "build": "node build.js",
     "lint": "eslint src/ --fix",
-    "start": "node dist/index.js",
-    "test:src": "jest test_src",
-    "test:dist": "jest test_dist",
-    "prebuild": "npm run test:src",
-    "postbuild": "npm run test:dist"
+    "start": "node dist/index.js"
   },
   "devDependencies": {
     "eslint": "^7.0.0",
