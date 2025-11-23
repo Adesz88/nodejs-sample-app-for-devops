@@ -92,7 +92,7 @@ const server = http.createServer(async (req, res) => {
   }
 
   if (pathname === '/add' && req.method === 'GET') {
-    console.log('/add endpoint called.');
+    console.log('/add vegpont meghiva.');
     const { num1, num2 } = query;
     
     if (!num1 || !num2) {
@@ -120,9 +120,9 @@ const server = http.createServer(async (req, res) => {
       const sum = addNumbers(parsedNum1, parsedNum2);
       calculationTotal.inc();
       res.writeHead(200, { 'Content-Type': 'text/plain' });
-      res.end(`The sum of ${parsedNum1} and ${parsedNum2} is ${sum}`);
+      res.end(`${parsedNum1} es ${parsedNum2} osszege: ${sum}`);
       endTimer(200);
-      console.log(`The sum of ${parsedNum1} and ${parsedNum2} is ${sum}`);
+      console.log(`${parsedNum1} es ${parsedNum2} osszege: ${sum}`);
     } catch (error) {
       calculationErrors.labels('calculation_error').inc();
       res.writeHead(500, { 'Content-Type': 'text/plain' });
